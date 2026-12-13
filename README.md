@@ -17,7 +17,7 @@ CheckTag is an iPhone, iPad and Mac app for schools and offices that track their
 - **Scan** the QR code or barcode with the camera, or with a **Bluetooth/USB scanner** (e.g. NETUM NT-1228BC in keyboard mode).
 - **Check out / check in** in two taps; the app only offers the operation allowed by the item's state.
 - **Loans vs year-long assignments**: short loans are followed with return times, reminders and an overdue list; year-long assignments (e.g. student Chromebooks) are kept apart and can be listed, filtered and exported to **PDF / CSV**.
-- **Lists**: personal lists (only on your device) or **shared lists** stored in Snipe-IT, with live status, who did the last check-out/check-in, and change notifications.
+- **Lists**: personal lists (only on your device) or **shared lists** stored in Snipe-IT, with live status, who did the last check-out/check-in, and change notifications; a step-by-step guide with an example helps you create the first one.
 - **Accessories and notes** for whoever hands items out: a yellow note when the item is scanned, and an accessories checklist at check-in ("Missing: charger" goes into the history).
 - Audits, people, new items, label printing (Snipe-IT label templates or a simple QR label).
 - English and Italian. Optional ⓘ help buttons (Settings).
@@ -30,7 +30,7 @@ CheckTag is an iPhone, iPad and Mac app for schools and offices that track their
 
 ## iPad and Mac
 
-On iPad the sections are in a sidebar with the details next to the list. On Mac, CheckTag opens by default in a compact, phone-like window: put it next to your other windows, pair a Bluetooth scanner and scan item after item at the front desk.
+On iPad the sections are in a sidebar with the details next to the list. On Mac, CheckTag opens by default in a compact, phone-like window: put it next to your other windows, pair a Bluetooth scanner and scan item after item at the front desk. It can also scan with the Mac's built-in or USB webcam, and has a menu bar icon for Scan and Settings.
 
 <img src="guide/img/ipad/en/01-assets.png" width="620" alt="iPad">
 
