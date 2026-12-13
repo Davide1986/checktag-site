@@ -1,0 +1,289 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>CheckTag – User Guide</title>
+<style>
+@page { size: Letter; margin: 16mm 14mm; }
+* { box-sizing: border-box; }
+body { font: 15px/1.55 -apple-system, "SF Pro Text", "Helvetica Neue", Arial, sans-serif; color: #1d1d1f; margin: 0; }
+.wrap { max-width: 900px; margin: 0 auto; padding: 32px 24px 64px; }
+.cover { text-align: center; padding: 90px 0 40px; page-break-after: always; }
+.cover img { width: 120px; border-radius: 26px; box-shadow: 0 8px 30px rgba(0,0,0,.15); }
+.cover h1 { font-size: 44px; margin: 24px 0 6px; letter-spacing: -.5px; }
+.cover p { font-size: 18px; color: #6e6e73; margin: 4px 0; }
+h2 { font-size: 26px; margin: 40px 0 10px; padding-top: 8px; border-top: 1px solid #e5e5ea; page-break-after: avoid; }
+h3 { font-size: 19px; margin: 26px 0 6px; page-break-after: avoid; }
+p, li { margin: 6px 0; }
+.toc { columns: 2; font-size: 15px; }
+.toc a { color: #0a66d8; text-decoration: none; }
+.row { display: flex; gap: 22px; align-items: flex-start; margin: 14px 0 22px; page-break-inside: avoid; }
+.row .shot { flex: 0 0 230px; }
+.row .shot img { width: 230px; border-radius: 22px; border: 1px solid #d2d2d7; box-shadow: 0 4px 16px rgba(0,0,0,.08); }
+.row .txt { flex: 1; }
+.pair { display: flex; gap: 16px; margin: 12px 0 22px; page-break-inside: avoid; }
+.pair img { width: 210px; border-radius: 20px; border: 1px solid #d2d2d7; }
+.wide img { width: 100%; border-radius: 14px; border: 1px solid #d2d2d7; margin: 10px 0 20px; page-break-inside: avoid; }
+ol.steps { counter-reset: s; list-style: none; padding-left: 0; }
+ol.steps > li { counter-increment: s; position: relative; padding-left: 38px; margin: 10px 0; }
+ol.steps > li::before { content: counter(s); position: absolute; left: 0; top: 0; width: 26px; height: 26px; border-radius: 50%;
+  background: #0a66d8; color: #fff; font-weight: 700; font-size: 14px; display: flex; align-items: center; justify-content: center; }
+.note { background: #f2f7ff; border-left: 4px solid #0a66d8; padding: 10px 14px; border-radius: 8px; margin: 12px 0; page-break-inside: avoid; }
+.warn { background: #fff6e5; border-left: 4px solid #ff9500; padding: 10px 14px; border-radius: 8px; margin: 12px 0; page-break-inside: avoid; }
+table { width: 100%; border-collapse: collapse; margin: 10px 0 18px; font-size: 14px; page-break-inside: auto; }
+th, td { border: 1px solid #d2d2d7; padding: 7px 9px; vertical-align: top; text-align: left; }
+th { background: #f5f5f7; }
+tr { page-break-inside: avoid; }
+.k { display: inline-block; padding: 1px 7px; border-radius: 6px; background: #f2f2f7; border: 1px solid #d2d2d7; font-size: 13px; }
+.p1 { color: #c62828; font-weight: 700; } .p2 { color: #e65100; font-weight: 700; } .p3 { color: #2e7d32; font-weight: 700; }
+.stars { color: #ff9500; letter-spacing: 1px; }
+.lang { float: right; font-size: 13px; } .lang a { color: #0a66d8; }
+footer { margin-top: 50px; color: #86868b; font-size: 12px; text-align: center; }
+@media print { .lang { display: none; } a { color: inherit; text-decoration: none; } }
+</style></head><body><div class="wrap">
+<div class="lang"><a href="CheckTag-Guida-IT.html">Italiano</a></div>
+<div class="cover">
+  <img src="img/icon.png">
+  <h1>CheckTag</h1>
+  <p>User Guide – iPhone &amp; iPad</p>
+  <p>Scan an item, assign it to a person, get it back.</p>
+  <p style="font-size:14px;margin-top:30px">Version 1.3 · December 2026</p>
+</div>
+
+<h2 id="toc">Contents</h2>
+<div class="toc"><ol>
+<li><a href="#what">What CheckTag does</a></li>
+<li><a href="#before">Before you start</a></li>
+<li><a href="#connect">Connect to your server</a></li>
+<li><a href="#home">The Home screen</a></li>
+<li><a href="#out">Hand out an item (check-out)</a></li>
+<li><a href="#in">Take an item back (check-in)</a></li>
+<li><a href="#returns">Items due back and reminders</a></li>
+<li><a href="#assign">Loans and long-term assignments</a></li>
+<li><a href="#lists">Lists</a></li>
+<li><a href="#notfound">When the person is not in the system</a></li>
+<li><a href="#find">Find an item</a></li>
+<li><a href="#people">People</a></li>
+<li><a href="#audit">Audits</a></li>
+<li><a href="#add">Add or edit an item</a></li>
+<li><a href="#more">Statistics and Settings</a></li>
+<li><a href="#ipad">iPad</a></li>
+<li><a href="#trouble">Troubleshooting</a></li>
+<li><a href="#cheat">One-page cheat sheet</a></li>
+</ol></div>
+
+<h2 id="what">1. What CheckTag does</h2>
+<p>CheckTag is the mobile front-end of your <b>Snipe-IT</b> asset system. Every laptop, tablet, camera or other item carries a label with a QR code or barcode. With CheckTag you:</p>
+<ul>
+<li><b>scan</b> the label with the iPhone or iPad camera,</li>
+<li><b>check out</b> the item to the person who picks it up (optionally with a return date),</li>
+<li><b>check in</b> the item when it comes back,</li>
+<li>see at any moment <b>who has what</b>, and run <b>audits</b>.</li>
+</ul>
+<p>Everything you do is saved immediately on your Snipe-IT server, so the web console and the app always show the same data.</p>
+
+<h2 id="before">2. Before you start</h2>
+<table>
+<tr><th>You need</th><th>Where to get it</th></tr>
+<tr><td>Server address</td><td>Ask your IT administrator, e.g. <span class="k">https://snipeit.yourschool.org</span></td></tr>
+<tr><td>Personal API token</td><td>Snipe-IT web → your name (top right) → <b>Manage API Keys</b> → <b>Create New Token</b>. Copy it once: it is shown only at creation.</td></tr>
+<tr><td>Network access</td><td>Be on the organization's Wi-Fi, or connect the <b>VPN</b> if the server is internal.</td></tr>
+<tr><td>Labels on items</td><td>Print them from Snipe-IT (Assets → select → <b>Generate Labels</b>). QR codes work best.</td></tr>
+</table>
+<div class="note"><b>Your token = your identity.</b> Every check-out you make is recorded under your Snipe-IT user. Do not share the token; if you lose the phone, delete the token in Snipe-IT.</div>
+
+<h2 id="connect">3. Connect to your server</h2>
+<div class="row"><div class="shot"><img src="img/iphone/en/00-welcome.png"></div><div class="txt">
+<ol class="steps">
+<li>Open CheckTag. The <b>Welcome</b> screen appears the first time.</li>
+<li>Choose the <b>Language</b> (Automatic follows the iPhone).</li>
+<li>Type the <b>server address</b> and paste the <b>API token</b>.</li>
+<li>Leave <b>Accept self-signed certificate</b> off, unless your administrator tells you the server uses its own certificate.</li>
+<li>Tap <b>Connect</b>. When you see "Connected as …" the app opens.</li>
+<li>If iOS asks to find devices on the <b>Local Network</b>, tap <b>Allow</b>.</li>
+</ol>
+<div class="note">No server yet? Tap <b>Try the demo</b> to practice with sample data. Nothing is saved and nothing is sent.</div></div></div>
+
+<h2 id="home">4. The Home screen</h2>
+<div class="row"><div class="shot"><img src="img/iphone/en/01-home.png"></div><div class="txt">
+<ul>
+<li><b>Search bar</b> – find any item by name, tag, serial or person.</li>
+<li><b>Scan device</b> – the big blue button: opens the camera. This is what you will use most.</li>
+<li><b>Check in / Check out</b> – shortcuts that open the scanner already in "return" or "hand out" mode.</li>
+<li><b>Inventory summary</b> – totals: all devices, assigned, available, in maintenance. <b>Tap a tile</b> to open the Assets list already filtered (e.g. tap <i>Available</i> to see what you can hand out).</li>
+<li><b>To be returned</b> – items overdue or due back today (see chapter 7).</li>
+<li><b>Recent devices</b> – the last items that changed.</li>
+<li>The tab bar at the bottom: <b>Home</b>, <b>Assets</b>, <b>Scanner</b>, <b>Users</b>, <b>More</b>.</li>
+</ul></div></div>
+
+<h2 id="out">5. Hand out an item (check-out)</h2>
+<p>This is the everyday desk workflow: someone comes to pick up equipment.</p>
+<div class="row"><div class="shot"><img src="img/iphone/en/04b-scan-found.png"></div><div class="txt">
+<ol class="steps">
+<li>Tap <b>Scan device</b> (or <b>Check out</b>) on Home.</li>
+<li>Point the camera at the label. The phone vibrates when the code is read.<br>
+<small>No label or damaged code? Type the tag (e.g. <span class="k">CT-1003</span>) in the field under the camera and tap <b>Go</b>.</small></li>
+<li>The item card appears: name, tag, model, serial and status. If the item is <b>available</b> you see the blue <b>Check out</b> button.</li>
+</ol></div></div>
+<div class="row"><div class="shot"><img src="img/iphone/en/04-checkout.png"></div><div class="txt">
+<ol class="steps" start="4">
+<li>Choose <b>User</b> (the person), then tap the <b>User</b> row and search by name. You can also check out to a <b>Location</b> (e.g. a classroom) or to another <b>Asset</b> (e.g. a cart).</li>
+<li><b>Return by</b> is already filled in with today at the default return time (e.g. 17:30). Change it if needed, or tap <b>Today</b>, <b>Tomorrow</b> or <b>In a week</b>. Turn off <b>Expected check-in</b> for items that are not lent for a fixed time.</li>
+<li>Optional: add a <b>Note</b> (e.g. "charger included").</li>
+<li>Tap <b>Check out</b> (top right). A green confirmation appears and you can tap <b>Scan next</b> for the following item.</li>
+</ol>
+<div class="note">Handing several items to the same person? Just repeat: scan → Check out → pick the person.</div></div></div>
+
+<h2 id="in">6. Take an item back (check-in)</h2>
+<div class="row"><div class="shot"><img src="img/iphone/en/04c-scan-out.png"></div><div class="txt">
+<ol class="steps">
+<li>Tap <b>Check in</b> on Home (or <b>Scan device</b>).</li>
+<li>Scan the label. The card shows <b>who has it</b> and the green <b>Check in</b> button.</li>
+<li>Tap <b>Check in</b> and confirm. Done: the item is available again.</li>
+<li>Choose <b>Check in with location or note…</b> if the item goes to a different place than usual, or to record its condition (e.g. "screen scratched").</li>
+</ol></div></div>
+<div class="row"><div class="shot"><img src="img/iphone/en/05-checkin.png"></div><div class="txt"><p>The detailed check-in form: <b>Location</b> (leave empty to use the item's default location) and <b>Note</b>.</p>
+<div class="warn">If the scanner says <b>"No operation available"</b>, the item is in a status that does not allow check-out (for example <i>Out for repair</i> or <i>Archived</i>). Ask your administrator.</div></div></div>
+
+<h2 id="returns">7. Items due back and reminders</h2>
+<div class="row"><div class="shot"><img src="img/iphone/en/14-returns.png"></div><div class="txt"><p>The <b>To be returned</b> card on Home shows how many items are <b>overdue</b> and how many are due <b>today</b>, with the next return time. Tap it to open <b>Returns</b>:</p>
+<ul><li><b>Overdue</b> (red): the return time has passed and the item has not been checked in.</li>
+<li><b>Due today</b> (orange) and <b>Upcoming</b> (blue).</li>
+<li>Each row shows the item, its tag, <b>who has it</b> and the return time. Tap it for details, or swipe left and tap <b>Check in</b>.</li></ul>
+<div class="note">The list is always read live from Snipe-IT: an item checked in on the web or by a colleague disappears automatically.</div>
+<p><b>Reminders</b>: in <b>More › Settings › Returns</b> set the <b>Default return time</b> and turn on <b>Return reminders</b> (allow notifications when asked). At each return time this iPhone shows a notification such as <i>"3 items are expected back at 17:30"</i>; tapping it opens the live list. Every operator who turns reminders on gets them.</p>
+<div class="warn">Administrators: Snipe-IT can also send <b>email</b> alerts for overdue items. Enable them in Snipe-IT under <b>Admin › Settings › Notifications</b> (alert email and expected check-in alerts). Snipe-IT 6.4 or later is required for the Returns list.</div></div></div>
+
+<h2 id="assign">8. Loans and long-term assignments</h2>
+<p>Many items are handed out for the whole school year (for example a student Chromebook). They are not "loans" to chase every day, so CheckTag keeps them apart:</p>
+<ul>
+<li>A <b>loan</b> is a check-out whose return date is at most <b>14 days</b> after the hand-out (change it in <b>Settings › Returns › A loan lasts</b>), or an item in a category marked <b>Always loans</b>.</li>
+<li>Everything else checked out is a <b>long-term assignment</b>. Home, Returns and the reminders show <b>only loans</b>.</li>
+</ul>
+<div class="row"><div class="shot"><img src="img/iphone/en/17-assignments.png"></div><div class="txt"><p>To see <b>everything</b> that is out: <b>Returns › Show all assignments</b>.</p>
+<ul><li>Switch between <b>All</b>, <b>Loans</b> and <b>Long-term</b>.</li>
+<li>Search by tag, name, serial or person.</li>
+<li>The filter button groups by <b>category, model, location or person</b>, and filters by category, location or <b>overdue only</b>.</li>
+<li>The share button exports what you see as <b>PDF</b> (A4, ready to print) or <b>CSV</b> for Excel/Numbers, and shares it by email, WhatsApp, Telegram, AirDrop or print.</li></ul>
+<div class="warn">Reports contain people's names: share them only with authorised colleagues. The temporary file is deleted when you close the preview.</div></div></div>
+
+<h2 id="lists">9. Lists</h2>
+<p>A list groups the items you want to follow, for example <i>"Share iPad Math"</i> or <i>"Lab cameras"</i>. Open <b>More › Lists</b> (on iPad: <b>Lists</b> in the sidebar) and tap <b>+</b>: give it a name, a colour and choose the type.</p>
+<table>
+<tr><th>Type</th><th>Where it lives</th><th>Who sees it</th></tr>
+<tr><td><b>Personal</b></td><td>Only on your iPhone/iPad, encrypted</td><td>Only you</td></tr>
+<tr><td><b>Shared</b></td><td>In Snipe-IT (field "CheckTag list")</td><td>Every operator of the same server</td></tr>
+</table>
+<div class="row"><div class="shot"><img src="img/iphone/en/19-list.png"></div><div class="txt"><p>Inside a list:</p>
+<ul><li>at the top, how many items are <b>out</b>, <b>overdue</b> and <b>available</b>;</li>
+<li>for each item, <b>who has it</b>, the return time and <b>who did the last check-out or check-in, and when</b>;</li>
+<li><b>+</b> adds items with the <b>scanner</b> (one after another) or by typing the tag; swipe left to remove one (the item itself is not deleted);</li>
+<li>the <b>•••</b> menu: <b>Notify me of changes</b>, colour, export <b>PDF/CSV</b>.</li></ul>
+<div class="note">Notifications are generic ("List … – something changed"): no names on the lock screen. iOS decides when to check in the background; the list is always up to date when you open it.</div></div></div>
+<div class="warn"><b>Administrators – one-time setup for shared lists</b>
+<ol><li>Snipe-IT › Admin › Custom Fields: create a <b>Text</b> field named exactly <b>CheckTag list</b> (not encrypted).</li>
+<li>Add it to the <b>Fieldsets</b> of the models that can go in a list, <b>not required</b>.</li>
+<li>Operators who add or remove items in shared lists need the <b>Assets › Edit</b> permission.</li></ol>
+An item can be in one shared list and in any number of personal lists. Colour and notifications of a shared list are saved only on your device.</div>
+
+<h2 id="notfound">10. When the person is not in the system</h2>
+<div class="row"><div class="shot"><img src="img/iphone/en/15-newuser.png"></div><div class="txt"><p>Someone who is not in Snipe-IT yet can still receive the item: you add them on the spot, during the check-out.</p>
+<ol class="steps">
+<li>In the check-out, tap <b>User</b> and search by <b>last name</b>, <b>username</b> or <b>email</b> (the search matches all of them).</li>
+<li>Not found? Tap <b>Add "…" as a new person</b> at the top of the list: the name you typed is already filled in.</li>
+<li>Complete <b>First name</b>, <b>Last name</b> and, if you have them, <b>Email</b> and <b>Employee or student number</b>. The <b>Username</b> is suggested automatically.</li>
+<li>Tap <b>Add</b>: the person is created in Snipe-IT and selected. Finish with <b>Check out</b>.</li>
+</ol>
+<p>You can also add people from the <b>Users</b> tab with the <span class="k">+</span> button.</p>
+<div class="note">People added from the app <b>cannot sign in</b> to Snipe-IT (no password): they only receive items. Your API token needs the <b>Create users</b> permission; otherwise ask an administrator to grant it.</div></div></div>
+<div class="note"><b>For administrators – keep the people list complete.</b> Snipe-IT can import people automatically from your existing directory:
+<ul>
+<li><b>Active Directory / LDAP</b>: Settings → LDAP → enable and schedule the <i>LDAP Sync</i>.</li>
+<li><b>Google Workspace</b>: export users to CSV (Admin console → Users → Download) and import them, or use SAML/Google login so people are created when they first sign in.</li>
+<li><b>CSV</b>: People → Import → upload a CSV with first name, last name, username, email.</li>
+</ul>
+If a person added from the app is later imported, merge or deactivate the duplicate in Snipe-IT.</div>
+
+<h2 id="find">11. Find an item</h2>
+<div class="row"><div class="shot"><img src="img/iphone/en/02-assets.png"></div><div class="txt">
+<ul>
+<li>Open the <b>Assets</b> tab. Type in the search field: name, tag, serial or model.</li>
+<li>Use the chips <b>All · Available · Assigned · Pending · …</b> to filter. The number shows how many items are in each group.</li>
+<li>The colored dot is the status: <span style="color:#34c759">●</span> available, <span style="color:#0a84ff">●</span> assigned, <span style="color:#ff9500">●</span> pending, <span style="color:#ff3b30">●</span> unavailable, <span style="color:#8e8e93">●</span> archived. Assigned items also show the person's name.</li>
+<li>Tap <span class="k">⇅</span> to sort (newest, name, tag) and <span class="k">+</span> to add an item.</li>
+</ul></div></div>
+<div class="row"><div class="shot"><img src="img/iphone/en/03-detail.png"></div><div class="txt">
+<p>Tap an item to open its <b>detail</b>:</p>
+<ul>
+<li>Main buttons: <b>Check out / Check in</b>, <b>Audit</b>, <b>Edit</b>.</li>
+<li><b>Overview</b> – tag, serial, category, model, manufacturer, location, dates.</li>
+<li><b>Assignment</b> – who has it, since when, expected return.</li>
+<li><b>History</b> – every check-out, check-in, audit and change.</li>
+<li><b>Maintenance</b> – repairs and upgrades recorded in Snipe-IT.</li>
+</ul></div></div>
+
+<h2 id="people">12. People</h2>
+<div class="pair"><img src="img/iphone/en/06-users.png"><img src="img/iphone/en/07-user.png"></div>
+<p>The <b>Users</b> tab lists everyone in Snipe-IT with job title and email; the blue number is how many items the person currently has. Tap a person to see contact details and the list of <b>assigned assets</b> – useful when someone leaves and must return everything.</p>
+
+<h2 id="audit">13. Audits</h2>
+<div class="row"><div class="shot"><img src="img/iphone/en/08-audit.png"></div><div class="txt">
+<p><b>More → Audit</b> shows items whose audit is <b>Due soon</b> or <b>Overdue</b>. An audit confirms that the item physically exists where it should.</p>
+<ol class="steps">
+<li>Find the item (scan or open it from the list).</li>
+<li>Tap <b>Audit</b> in the item detail, or swipe the row in the audit list.</li>
+<li>Confirm. The next audit date is calculated by Snipe-IT.</li>
+</ol></div></div>
+
+<h2 id="add">14. Add or edit an item</h2>
+<div class="row"><div class="shot"><img src="img/iphone/en/09-new-asset.png"></div><div class="txt">
+<p>Assets → <b>+</b> (or <b>Edit</b> in the detail):</p>
+<ul>
+<li><b>Asset tag</b> – leave empty if Snipe-IT generates tags automatically.</li>
+<li><b>Name</b>, <b>Serial</b> – optional but recommended.</li>
+<li><b>Model</b> and <b>Status</b> – required.</li>
+<li><b>Default location</b> – where the item lives when not checked out.</li>
+<li>Tap <b>Save</b>.</li>
+</ul>
+<div class="note">Items cannot be deleted from the app on purpose: deleting is done in the Snipe-IT web console by an administrator.</div></div></div>
+<div class="row"><div class="shot"><img src="img/iphone/en/16-label.png"></div><div class="txt"><p><b>Print a label</b>: in the item detail tap <span class="k">⋯</span> → <b>Print label</b>.</p>
+<ul><li>The label uses the template configured in Snipe-IT (<b>Admin › Labels</b>), the same one as the web console.</li>
+<li><b>Print</b> sends it to an AirPrint printer; <span class="k">⇪</span> shares the PDF, e.g. to the app of a Brother, Dymo or Zebra label printer, or to Files.</li>
+<li>If the server cannot produce the label, CheckTag makes a simple one (QR code + tag + name, 2.25" × 1.25"). The QR code opens the item when scanned with CheckTag.</li></ul></div></div>
+
+<h2 id="more">15. Statistics and Settings</h2>
+<div class="pair"><img src="img/iphone/en/11-stats.png"><img src="img/iphone/en/12-more.png"><img src="img/iphone/en/13-settings.png"></div>
+<ul>
+<li><b>More → Statistics</b>: totals, distribution chart, top categories and recent activity.</li>
+<li><b>More → Settings</b>: language, server and token, <b>Require Face ID</b> to open the app, theme (light/dark), and <b>Sign out</b>.</li>
+<li>The bottom of the <b>More</b> screen shows the connection: green = connected, red = offline, with the last sync time.</li>
+</ul>
+
+<h2 id="ipad">16. iPad</h2>
+<div class="wide"><img src="img/ipad/en/01-assets.png"></div>
+<p>On iPad the sections are in the sidebar on the left (Dashboard, Assets, Scan, Returns, Lists, Audit, Users, Settings) and the item detail opens next to the list, so you can move through many items quickly. A Bluetooth/USB barcode scanner that types like a keyboard can be used in the manual tag field.</p>
+
+<h2 id="trouble">17. Troubleshooting</h2>
+<table>
+<tr><th>Message</th><th>What to do</th></tr>
+<tr><td>Cannot reach the server</td><td>Check Wi-Fi. If the server is internal, connect the <b>VPN</b> first. If it still fails right after connecting the VPN, turn Wi-Fi off and on (the phone may have remembered the "not found" answer). Check iOS Settings → CheckTag → <b>Local Network</b> is on.</td></tr>
+<tr><td>Invalid or expired API token (401)</td><td>Create a new token in Snipe-IT and paste it in Settings.</td></tr>
+<tr><td>Untrusted HTTPS certificate</td><td>Only if your administrator confirms the server uses its own certificate: turn on <b>Accept self-signed certificate</b>.</td></tr>
+<tr><td>The server certificate has changed</td><td>The certificate is different from the first connection. Ask IT; if the change is expected, turn the self-signed option off and on again.</td></tr>
+<tr><td>Plain HTTP is blocked</td><td>Use the https:// address, or the server IP address on the local network.</td></tr>
+<tr><td>No asset found for "…"</td><td>The label is not in Snipe-IT, or belongs to another system. Type the tag manually to double-check.</td></tr>
+<tr><td>Camera not available</td><td>iOS Settings → CheckTag → allow <b>Camera</b>. You can always type the tag.</td></tr>
+</table>
+
+<h2 id="cheat">18. One-page cheat sheet</h2>
+<table>
+<tr><th style="width:28%">I want to…</th><th>Do this</th></tr>
+<tr><td><b>Give an item to someone</b></td><td>Home → <b>Check out</b> → scan → choose person → (return date) → <b>Check out</b></td></tr>
+<tr><td><b>Take an item back</b></td><td>Home → <b>Check in</b> → scan → <b>Check in</b></td></tr>
+<tr><td><b>Know who has an item</b></td><td>Scan it, or search it in Assets → detail → Assignment</td></tr>
+<tr><td><b>Know what a person has</b></td><td>Users → tap the person</td></tr>
+<tr><td><b>Person not found</b></td><td>Search by last name/email → otherwise check out to "Front Desk" location with a note, and ask IT to add the person</td></tr>
+<tr><td><b>Audit</b></td><td>More → Audit → Due soon / Overdue → Audit</td></tr>
+<tr><td><b>See everything that is out</b></td><td>Returns → <b>Show all assignments</b> → filter → share PDF/CSV</td></tr>
+<tr><td><b>Follow a group of items</b></td><td>More → <b>Lists</b> → + → name, colour → add with the scanner</td></tr>
+<tr><td><b>Practice</b></td><td>Settings → Sign out → <b>Try the demo</b></td></tr>
+</table>
+<footer>CheckTag is an independent app and is not affiliated with Snipe-IT or Grokability, Inc. Screenshots show fictitious demo data.</footer>
+</div></body></html>
