@@ -30,9 +30,14 @@ CheckTag is an iPhone, iPad and Mac app for schools and offices that track their
 
 ## iPad and Mac
 
-On iPad the sections are in a sidebar with the details next to the list. On Mac, CheckTag opens by default in a compact, phone-like window: put it next to your other windows, pair a Bluetooth scanner and scan item after item at the front desk. It can also scan with the Mac's built-in or USB webcam, and has a menu bar icon for Scan and Settings.
+On iPad and Mac the sections are in a sidebar with the details next to the list. On Mac you can also switch to a compact, phone-like window: put it next to your other windows, pair a Bluetooth/USB scanner and scan item after item at the front desk. CheckTag can scan with the Mac's built-in or USB webcam, and has an optional menu bar icon for Scan and Settings (⌘, opens Settings).
 
 <img src="guide/img/ipad/en/01-assets.png" width="620" alt="iPad">
+
+<p>
+<img src="guide/img/mac/en/05-scan.png" width="620" alt="Mac with a Bluetooth scanner">
+<img src="guide/img/mac/en/06-compact-home.png" width="180" alt="Mac, compact window">
+</p>
 
 ## Privacy and security
 
