@@ -65,7 +65,7 @@ footer { margin-top: 50px; color: #86868b; font-size: 12px; text-align: center; 
 <li><a href="#audit">Audits</a></li>
 <li><a href="#add">Add or edit an item</a></li>
 <li><a href="#more">Statistics and Settings</a></li>
-<li><a href="#ipad">iPad</a></li>
+<li><a href="#ipad">iPad, Mac and Bluetooth scanner</a></li>
 <li><a href="#trouble">Troubleshooting</a></li>
 <li><a href="#cheat">One-page cheat sheet</a></li>
 </ol></div>
@@ -267,9 +267,19 @@ If a person added from the app is later imported, merge or deactivate the duplic
 <li>The bottom of the <b>More</b> screen shows the connection: green = connected, red = offline, with the last sync time.</li>
 </ul>
 
-<h2 id="ipad">17. iPad</h2>
+<h2 id="ipad">17. iPad, Mac and Bluetooth scanner</h2>
 <div class="wide"><img src="img/ipad/en/01-assets.png"></div>
-<p>On iPad the sections are in the sidebar on the left (Dashboard, Assets, Scan, Returns, Lists, Audit, Users, Settings) and the item detail opens next to the list, so you can move through many items quickly. A Bluetooth/USB barcode scanner that types like a keyboard can be used in the manual tag field.</p>
+<p>On iPad the sections are in the sidebar on the left (Dashboard, Assets, Scan, Returns, Lists, Audit, Users, Settings) and the item detail opens next to the list. On a <b>Mac</b> (Apple silicon or Intel with macOS 14+), CheckTag opens by default in a narrow window that looks and works <b>like the iPhone app</b>, handy on a desk next to other windows. Change it in <b>Settings › Scanner and desk › Compact layout (like iPhone)</b>.</p>
+<h3>Bluetooth or USB barcode scanner (e.g. NETUM NT-1228BC)</h3>
+<div class="pair"><img src="img/iphone/en/22-scanner-ready.png"><img src="img/iphone/en/20-scan-notes.png"></div>
+<ol>
+<li>Put the scanner in <b>HID (keyboard) mode</b> and pair it in the Bluetooth settings of the Mac, iPad or iPhone (see the scanner's manual for the setup barcodes).</li>
+<li>Set it to send <b>Enter</b> after each code (usually the default).</li>
+<li>Set the scanner's <b>keyboard language</b> to the same language as the device (e.g. Italian). If they differ, "-" may arrive as "'": CheckTag corrects this automatically, but matching languages is safer.</li>
+<li>In CheckTag turn on <b>Settings › Scanner and desk › Bluetooth/USB scanner</b> (already on for Mac).</li>
+</ol>
+<p>The <b>Scan</b> screen then shows <i>Ready for the scanner</i>: scan a label, the item opens with its notes and the right action (check-out or check-in), and you can scan the next one at any time without touching the screen.</p>
+<div class="note">On iPhone and iPad a paired keyboard scanner hides the on-screen keyboard: that is normal. To type by hand, disconnect the scanner or turn off the option.</div>
 
 <h2 id="trouble">18. Troubleshooting</h2>
 <table>

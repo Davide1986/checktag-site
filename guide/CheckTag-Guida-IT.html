@@ -55,7 +55,7 @@ footer { margin-top: 50px; color: #86868b; font-size: 12px; text-align: center; 
 <li><a href="#notfound">Se la persona non è censita</a></li><li><a href="#find">Trovare un oggetto</a></li>
 <li><a href="#people">Persone</a></li><li><a href="#audit">Verifiche (audit)</a></li>
 <li><a href="#add">Aggiungere o modificare un oggetto</a></li><li><a href="#more">Statistiche e Impostazioni</a></li>
-<li><a href="#ipad">iPad</a></li><li><a href="#trouble">Problemi comuni</a></li><li><a href="#cheat">Promemoria in una pagina</a></li>
+<li><a href="#ipad">iPad, Mac e scanner Bluetooth</a></li><li><a href="#trouble">Problemi comuni</a></li><li><a href="#cheat">Promemoria in una pagina</a></li>
 </ol></div>
 
 <h2 id="what">1. Cosa fa CheckTag</h2>
@@ -202,9 +202,19 @@ Un oggetto può stare in una sola lista condivisa e in quante liste personali vu
 <div class="pair"><img src="img/iphone/it/11-stats.png"><img src="img/iphone/it/12-more.png"><img src="img/iphone/it/13-settings.png"></div>
 <p><b>Altro → Statistiche</b>: totali, grafici e attività recenti. <b>Altro → Impostazioni</b>: lingua, server e token, <b>Richiedi Face ID</b>, tema, <b>Mostra i pulsanti di aiuto</b> (aggiunge una ⓘ con una breve spiegazione nelle schermate principali; spento di base), <b>Esci</b>. In fondo ad <b>Altro</b> lo stato della connessione (verde/rosso) e l'ultima sincronizzazione.</p>
 
-<h2 id="ipad">17. iPad</h2>
+<h2 id="ipad">17. iPad, Mac e scanner Bluetooth</h2>
 <div class="wide"><img src="img/ipad/it/01-assets.png"></div>
-<p>Su iPad le sezioni sono nella barra laterale e il dettaglio si apre accanto all'elenco. Un lettore di codici Bluetooth/USB che "scrive come una tastiera" funziona nel campo del tag manuale.</p>
+<p>Su iPad le sezioni sono nella barra laterale (Dashboard, Asset, Scansiona, Rientri, Liste, Verifiche, Utenti, Impostazioni) e il dettaglio si apre accanto all'elenco. Su <b>Mac</b> (Apple silicon o Intel con macOS 14+) CheckTag si apre di base in una finestra stretta che si usa <b>come l'app per iPhone</b>, comoda sulla scrivania accanto ad altre finestre. Si cambia in <b>Impostazioni › Scanner e postazione › Layout compatto (come iPhone)</b>.</p>
+<h3>Scanner di codici Bluetooth o USB (es. NETUM NT-1228BC)</h3>
+<div class="pair"><img src="img/iphone/it/22-scanner-ready.png"><img src="img/iphone/it/20-scan-notes.png"></div>
+<ol>
+<li>Metti lo scanner in <b>modalità HID (tastiera)</b> e abbinalo nelle impostazioni Bluetooth del Mac, dell'iPad o dell'iPhone (i codici di configurazione sono nel manuale dello scanner).</li>
+<li>Impostalo per inviare <b>Invio</b> dopo ogni codice (di solito è già così).</li>
+<li>Imposta la <b>lingua tastiera</b> dello scanner uguale a quella del dispositivo (es. Italiano). Se sono diverse, il "-" può arrivare come "'": CheckTag lo corregge da solo, ma con la stessa lingua è più sicuro.</li>
+<li>In CheckTag attiva <b>Impostazioni › Scanner e postazione › Scanner Bluetooth/USB</b> (su Mac è già attivo).</li>
+</ol>
+<p>La schermata <b>Scansiona</b> mostra <i>Pronto per lo scanner</i>: scansioni un'etichetta, l'oggetto si apre con le sue note e l'operazione giusta (check-out o check-in), e puoi scansionare il successivo in qualsiasi momento senza toccare lo schermo.</p>
+<div class="note">Su iPhone e iPad uno scanner abbinato come tastiera nasconde la tastiera sullo schermo: è normale. Per scrivere a mano scollega lo scanner o disattiva l'opzione.</div>
 
 <h2 id="trouble">18. Problemi comuni</h2>
 <table><tr><th>Messaggio</th><th>Cosa fare</th></tr>
