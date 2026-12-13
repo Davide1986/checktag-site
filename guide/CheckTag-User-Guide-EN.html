@@ -58,6 +58,7 @@ footer { margin-top: 50px; color: #86868b; font-size: 12px; text-align: center; 
 <li><a href="#returns">Items due back and reminders</a></li>
 <li><a href="#assign">Loans and long-term assignments</a></li>
 <li><a href="#lists">Lists</a></li>
+<li><a href="#opnotes">Accessories and notes</a></li>
 <li><a href="#notfound">When the person is not in the system</a></li>
 <li><a href="#find">Find an item</a></li>
 <li><a href="#people">People</a></li>
@@ -183,7 +184,17 @@ footer { margin-top: 50px; color: #86868b; font-size: 12px; text-align: center; 
 <li>Operators who add or remove items in shared lists need the <b>Assets › Edit</b> permission.</li></ol>
 An item can be in one shared list and in any number of personal lists. Colour and notifications of a shared list are saved only on your device.</div>
 
-<h2 id="notfound">10. When the person is not in the system</h2>
+<h2 id="opnotes">10. Accessories and notes for whoever hands it out</h2>
+<div class="pair"><img src="img/iphone/en/20-scan-notes.png"><img src="img/iphone/en/21-checkin-acc.png"></div>
+<p>Two optional Snipe-IT fields help the person at the desk:</p>
+<ul>
+<li><b>Accessories</b> (for example <i>"Charger, case, Apple Pencil"</i>): at check-out CheckTag shows <b>Hand over also…</b>; at check-in every accessory becomes a <b>checkbox</b>. If something is not ticked, CheckTag asks and writes <i>"Missing: charger"</i> in the check-in note, so it stays in the item's history.</li>
+<li><b>Note for whoever hands it out</b> (for example <i>"Weak battery: hand over the spare one too"</i>): shown in <b>yellow</b> as soon as the item is scanned, and in the item details.</li>
+</ul>
+<p>To change them: item details › <b>•••</b> › <b>Notes for operators…</b> (requires the Assets › Edit permission).</p>
+<div class="warn"><b>Administrators – one-time setup</b>: in Admin › Custom Fields create two <b>Text</b> fields named exactly <b>CheckTag accessories</b> and <b>CheckTag note</b> (not encrypted), and add them to the Fieldsets of the models, <b>not required</b>. Never use them for passwords, unlock codes or personal data. For the condition of an item (damaged, in repair…) use Snipe-IT <b>Status Labels</b>.</div>
+
+<h2 id="notfound">11. When the person is not in the system</h2>
 <div class="row"><div class="shot"><img src="img/iphone/en/15-newuser.png"></div><div class="txt"><p>Someone who is not in Snipe-IT yet can still receive the item: you add them on the spot, during the check-out.</p>
 <ol class="steps">
 <li>In the check-out, tap <b>User</b> and search by <b>last name</b>, <b>username</b> or <b>email</b> (the search matches all of them).</li>
@@ -201,7 +212,7 @@ An item can be in one shared list and in any number of personal lists. Colour an
 </ul>
 If a person added from the app is later imported, merge or deactivate the duplicate in Snipe-IT.</div>
 
-<h2 id="find">11. Find an item</h2>
+<h2 id="find">12. Find an item</h2>
 <div class="row"><div class="shot"><img src="img/iphone/en/02-assets.png"></div><div class="txt">
 <ul>
 <li>Open the <b>Assets</b> tab. Type in the search field: name, tag, serial or model.</li>
@@ -219,11 +230,11 @@ If a person added from the app is later imported, merge or deactivate the duplic
 <li><b>Maintenance</b> – repairs and upgrades recorded in Snipe-IT.</li>
 </ul></div></div>
 
-<h2 id="people">12. People</h2>
+<h2 id="people">13. People</h2>
 <div class="pair"><img src="img/iphone/en/06-users.png"><img src="img/iphone/en/07-user.png"></div>
 <p>The <b>Users</b> tab lists everyone in Snipe-IT with job title and email; the blue number is how many items the person currently has. Tap a person to see contact details and the list of <b>assigned assets</b> – useful when someone leaves and must return everything.</p>
 
-<h2 id="audit">13. Audits</h2>
+<h2 id="audit">14. Audits</h2>
 <div class="row"><div class="shot"><img src="img/iphone/en/08-audit.png"></div><div class="txt">
 <p><b>More → Audit</b> shows items whose audit is <b>Due soon</b> or <b>Overdue</b>. An audit confirms that the item physically exists where it should.</p>
 <ol class="steps">
@@ -232,7 +243,7 @@ If a person added from the app is later imported, merge or deactivate the duplic
 <li>Confirm. The next audit date is calculated by Snipe-IT.</li>
 </ol></div></div>
 
-<h2 id="add">14. Add or edit an item</h2>
+<h2 id="add">15. Add or edit an item</h2>
 <div class="row"><div class="shot"><img src="img/iphone/en/09-new-asset.png"></div><div class="txt">
 <p>Assets → <b>+</b> (or <b>Edit</b> in the detail):</p>
 <ul>
@@ -248,19 +259,19 @@ If a person added from the app is later imported, merge or deactivate the duplic
 <li><b>Print</b> sends it to an AirPrint printer; <span class="k">⇪</span> shares the PDF, e.g. to the app of a Brother, Dymo or Zebra label printer, or to Files.</li>
 <li>If the server cannot produce the label, CheckTag makes a simple one (QR code + tag + name, 2.25" × 1.25"). The QR code opens the item when scanned with CheckTag.</li></ul></div></div>
 
-<h2 id="more">15. Statistics and Settings</h2>
+<h2 id="more">16. Statistics and Settings</h2>
 <div class="pair"><img src="img/iphone/en/11-stats.png"><img src="img/iphone/en/12-more.png"><img src="img/iphone/en/13-settings.png"></div>
 <ul>
 <li><b>More → Statistics</b>: totals, distribution chart, top categories and recent activity.</li>
-<li><b>More → Settings</b>: language, server and token, <b>Require Face ID</b> to open the app, theme (light/dark), and <b>Sign out</b>.</li>
+<li><b>More → Settings</b>: language, server and token, <b>Require Face ID</b> to open the app, theme (light/dark), <b>Show help buttons</b> (adds an ⓘ with a short explanation to the main screens; off by default) and <b>Sign out</b>.</li>
 <li>The bottom of the <b>More</b> screen shows the connection: green = connected, red = offline, with the last sync time.</li>
 </ul>
 
-<h2 id="ipad">16. iPad</h2>
+<h2 id="ipad">17. iPad</h2>
 <div class="wide"><img src="img/ipad/en/01-assets.png"></div>
 <p>On iPad the sections are in the sidebar on the left (Dashboard, Assets, Scan, Returns, Lists, Audit, Users, Settings) and the item detail opens next to the list, so you can move through many items quickly. A Bluetooth/USB barcode scanner that types like a keyboard can be used in the manual tag field.</p>
 
-<h2 id="trouble">17. Troubleshooting</h2>
+<h2 id="trouble">18. Troubleshooting</h2>
 <table>
 <tr><th>Message</th><th>What to do</th></tr>
 <tr><td>Cannot reach the server</td><td>Check Wi-Fi. If the server is internal, connect the <b>VPN</b> first. If it still fails right after connecting the VPN, turn Wi-Fi off and on (the phone may have remembered the "not found" answer). Check iOS Settings → CheckTag → <b>Local Network</b> is on.</td></tr>
@@ -272,7 +283,7 @@ If a person added from the app is later imported, merge or deactivate the duplic
 <tr><td>Camera not available</td><td>iOS Settings → CheckTag → allow <b>Camera</b>. You can always type the tag.</td></tr>
 </table>
 
-<h2 id="cheat">18. One-page cheat sheet</h2>
+<h2 id="cheat">19. One-page cheat sheet</h2>
 <table>
 <tr><th style="width:28%">I want to…</th><th>Do this</th></tr>
 <tr><td><b>Give an item to someone</b></td><td>Home → <b>Check out</b> → scan → choose person → (return date) → <b>Check out</b></td></tr>

@@ -51,7 +51,7 @@ footer { margin-top: 50px; color: #86868b; font-size: 12px; text-align: center; 
 <div class="toc"><ol>
 <li><a href="#what">Cosa fa CheckTag</a></li><li><a href="#before">Prima di iniziare</a></li>
 <li><a href="#connect">Collegarsi al server</a></li><li><a href="#home">La schermata Home</a></li>
-<li><a href="#out">Consegnare un oggetto (check-out)</a></li><li><a href="#in">Ritirare un oggetto (check-in)</a></li><li><a href="#returns">Rientri e promemoria</a></li><li><a href="#assign">Prestiti e assegnazioni annuali</a></li><li><a href="#lists">Liste</a></li>
+<li><a href="#out">Consegnare un oggetto (check-out)</a></li><li><a href="#in">Ritirare un oggetto (check-in)</a></li><li><a href="#returns">Rientri e promemoria</a></li><li><a href="#assign">Prestiti e assegnazioni annuali</a></li><li><a href="#lists">Liste</a></li><li><a href="#opnotes">Accessori e note</a></li>
 <li><a href="#notfound">Se la persona non è censita</a></li><li><a href="#find">Trovare un oggetto</a></li>
 <li><a href="#people">Persone</a></li><li><a href="#audit">Verifiche (audit)</a></li>
 <li><a href="#add">Aggiungere o modificare un oggetto</a></li><li><a href="#more">Statistiche e Impostazioni</a></li>
@@ -155,7 +155,17 @@ footer { margin-top: 50px; color: #86868b; font-size: 12px; text-align: center; 
 <li>Chi aggiunge o toglie oggetti dalle liste condivise deve avere il permesso <b>Asset › Modifica</b>.</li></ol>
 Un oggetto può stare in una sola lista condivisa e in quante liste personali vuoi. Colore e notifiche di una lista condivisa sono salvati solo sul tuo dispositivo.</div>
 
-<h2 id="notfound">10. Se la persona non è censita</h2>
+<h2 id="opnotes">10. Accessori e note per chi consegna</h2>
+<div class="pair"><img src="img/iphone/it/20-scan-notes.png"><img src="img/iphone/it/21-checkin-acc.png"></div>
+<p>Due campi facoltativi di Snipe-IT aiutano chi sta al banco:</p>
+<ul>
+<li><b>Accessori</b> (per esempio <i>"Caricatore, custodia, Apple Pencil"</i>): alla consegna CheckTag mostra <b>Consegna anche…</b>; al rientro ogni accessorio diventa una <b>casella da spuntare</b>. Se qualcosa non è spuntato, CheckTag chiede conferma e scrive <i>"Mancano: caricatore"</i> nella nota del rientro, così resta nello storico dell'oggetto.</li>
+<li><b>Nota per chi consegna</b> (per esempio <i>"Batteria debole: consegna anche quella di scorta"</i>): compare in <b>giallo</b> appena scansioni l'oggetto e nel dettaglio.</li>
+</ul>
+<p>Per modificarli: dettaglio dell'oggetto › <b>•••</b> › <b>Note per gli operatori…</b> (serve il permesso Asset › Modifica).</p>
+<div class="warn"><b>Amministratori – configurazione una tantum</b>: in Admin › Campi personalizzati crea due campi di tipo <b>Testo</b> chiamati esattamente <b>CheckTag accessories</b> e <b>CheckTag note</b> (non cifrati) e aggiungili ai Fieldset dei modelli, <b>non obbligatori</b>. Mai usarli per password, codici di sblocco o dati personali. Per lo stato dell'oggetto (danneggiato, in riparazione…) usa gli <b>Status Label</b> di Snipe-IT.</div>
+
+<h2 id="notfound">11. Se la persona non è censita</h2>
 <div class="row"><div class="shot"><img src="img/iphone/it/15-newuser.png"></div><div class="txt"><p>Chi non è ancora in Snipe-IT può ricevere l'oggetto lo stesso: lo aggiungi al momento, durante il check-out.</p>
 <ol class="steps"><li>Nel check-out tocca <b>Utente</b> e cerca per <b>cognome</b>, <b>username</b> o <b>email</b>.</li>
 <li>Non c'è? Tocca <b>Aggiungi "…" come nuova persona</b> in cima all'elenco: il nome che hai scritto è già compilato.</li>
@@ -165,7 +175,7 @@ Un oggetto può stare in una sola lista condivisa e in quante liste personali vu
 <div class="note">Le persone aggiunte dall'app <b>non possono accedere</b> a Snipe-IT (nessuna password): servono solo per consegnare gli oggetti. Il token API deve avere il permesso <b>Crea utenti</b>.</div></div></div>
 <div class="note"><b>Per gli amministratori.</b> Snipe-IT può importare le persone da <b>Active Directory/LDAP</b>, <b>Google Workspace</b> (CSV o accesso SAML/Google) e <b>CSV</b> (Persone → Importa). Se una persona aggiunta dall'app viene poi importata, unisci o disattiva il doppione in Snipe-IT.</div>
 
-<h2 id="find">11. Trovare un oggetto</h2>
+<h2 id="find">12. Trovare un oggetto</h2>
 <div class="row"><div class="shot"><img src="img/iphone/it/02-assets.png"></div><div class="txt"><ul>
 <li>Scheda <b>Asset</b>: cerca per nome, tag, seriale o modello.</li>
 <li>Filtri <b>Tutti · Disponibili · Assegnati · In attesa · …</b> con il conteggio.</li>
@@ -173,14 +183,14 @@ Un oggetto può stare in una sola lista condivisa e in quante liste personali vu
 <li><span class="k">⇅</span> ordina, <span class="k">+</span> aggiunge un oggetto.</li></ul></div></div>
 <div class="row"><div class="shot"><img src="img/iphone/it/03-detail.png"></div><div class="txt"><p>Tocca un oggetto per il <b>dettaglio</b>: pulsanti <b>Check-out/Check-in</b>, <b>Verifica</b>, <b>Modifica</b>; schede <b>Panoramica</b>, <b>Assegnazione</b>, <b>Storico</b>, <b>Manutenzione</b>.</p></div></div>
 
-<h2 id="people">12. Persone</h2>
+<h2 id="people">13. Persone</h2>
 <div class="pair"><img src="img/iphone/it/06-users.png"><img src="img/iphone/it/07-user.png"></div>
 <p>La scheda <b>Utenti</b> elenca le persone con ruolo ed email; il numero blu indica quanti oggetti hanno. Tocca una persona per vedere gli <b>asset assegnati</b>: utile quando qualcuno lascia l'organizzazione.</p>
 
-<h2 id="audit">13. Verifiche (audit)</h2>
+<h2 id="audit">14. Verifiche (audit)</h2>
 <div class="row"><div class="shot"><img src="img/iphone/it/08-audit.png"></div><div class="txt"><p><b>Altro → Verifica</b> mostra gli oggetti con verifica <b>In scadenza</b> o <b>In ritardo</b>. Apri l'oggetto (o scorri la riga) e tocca <b>Verifica</b>: Snipe-IT calcola la prossima data.</p></div></div>
 
-<h2 id="add">14. Aggiungere o modificare un oggetto</h2>
+<h2 id="add">15. Aggiungere o modificare un oggetto</h2>
 <div class="row"><div class="shot"><img src="img/iphone/it/09-new-asset.png"></div><div class="txt"><p>Asset → <b>+</b> (o <b>Modifica</b> nel dettaglio): <b>Asset tag</b> (vuoto = automatico), <b>Nome</b>, <b>Seriale</b>, <b>Modello</b> e <b>Stato</b> (obbligatori), <b>Posizione predefinita</b>. Tocca <b>Salva</b>.</p>
 <div class="note">L'eliminazione non è disponibile nell'app di proposito: si fa dal sito Snipe-IT.</div></div></div>
 <div class="row"><div class="shot"><img src="img/iphone/it/16-label.png"></div><div class="txt"><p><b>Stampare un'etichetta</b>: nel dettaglio dell'oggetto tocca <span class="k">⋯</span> → <b>Stampa etichetta</b>.</p>
@@ -188,15 +198,15 @@ Un oggetto può stare in una sola lista condivisa e in quante liste personali vu
 <li><b>Stampa</b> la invia a una stampante AirPrint; <span class="k">⇪</span> condivide il PDF, es. con l'app della stampante di etichette (Brother, Dymo, Zebra) o in File.</li>
 <li>Se il server non riesce a generarla, CheckTag ne crea una semplice (QR + tag + nome, 57 × 32 mm). Il QR apre l'oggetto quando lo scansioni con CheckTag.</li></ul></div></div>
 
-<h2 id="more">15. Statistiche e Impostazioni</h2>
+<h2 id="more">16. Statistiche e Impostazioni</h2>
 <div class="pair"><img src="img/iphone/it/11-stats.png"><img src="img/iphone/it/12-more.png"><img src="img/iphone/it/13-settings.png"></div>
-<p><b>Altro → Statistiche</b>: totali, grafici e attività recenti. <b>Altro → Impostazioni</b>: lingua, server e token, <b>Richiedi Face ID</b>, tema, <b>Esci</b>. In fondo ad <b>Altro</b> lo stato della connessione (verde/rosso) e l'ultima sincronizzazione.</p>
+<p><b>Altro → Statistiche</b>: totali, grafici e attività recenti. <b>Altro → Impostazioni</b>: lingua, server e token, <b>Richiedi Face ID</b>, tema, <b>Mostra i pulsanti di aiuto</b> (aggiunge una ⓘ con una breve spiegazione nelle schermate principali; spento di base), <b>Esci</b>. In fondo ad <b>Altro</b> lo stato della connessione (verde/rosso) e l'ultima sincronizzazione.</p>
 
-<h2 id="ipad">16. iPad</h2>
+<h2 id="ipad">17. iPad</h2>
 <div class="wide"><img src="img/ipad/it/01-assets.png"></div>
 <p>Su iPad le sezioni sono nella barra laterale e il dettaglio si apre accanto all'elenco. Un lettore di codici Bluetooth/USB che "scrive come una tastiera" funziona nel campo del tag manuale.</p>
 
-<h2 id="trouble">17. Problemi comuni</h2>
+<h2 id="trouble">18. Problemi comuni</h2>
 <table><tr><th>Messaggio</th><th>Cosa fare</th></tr>
 <tr><td>Impossibile raggiungere il server</td><td>Controlla il Wi-Fi; se il server è interno collega prima la <b>VPN</b>. Se fallisce subito dopo aver collegato la VPN, spegni e riaccendi il Wi-Fi (il telefono può aver memorizzato la risposta "non trovato"). Verifica Impostazioni iOS → CheckTag → <b>Rete locale</b>.</td></tr>
 <tr><td>Token API non valido (401)</td><td>Crea un nuovo token in Snipe-IT e incollalo nelle Impostazioni.</td></tr>
@@ -206,7 +216,7 @@ Un oggetto può stare in una sola lista condivisa e in quante liste personali vu
 <tr><td>Nessun asset trovato per "…"</td><td>L'etichetta non è in Snipe-IT. Prova a scrivere il tag a mano.</td></tr>
 </table>
 
-<h2 id="cheat">18. Promemoria in una pagina</h2>
+<h2 id="cheat">19. Promemoria in una pagina</h2>
 <table><tr><th style="width:28%">Voglio…</th><th>Faccio</th></tr>
 <tr><td><b>Consegnare</b></td><td>Home → <b>Check-out</b> → scansiono → scelgo la persona → (data rientro) → <b>Check-out</b></td></tr>
 <tr><td><b>Ritirare</b></td><td>Home → <b>Check-in</b> → scansiono → <b>Check-in</b></td></tr>
